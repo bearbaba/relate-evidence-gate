@@ -88,8 +88,8 @@ YouTube: https://www.youtube.com/watch?v=-IHK1IWvn6U (public, uploaded 2026-12-0
 
 ## Submission checklist
 
-- [ ] Push public GitHub repo, add topic `relate`
-- [ ] Verify clone-from-scratch: fresh venv, `pip install -r requirements.txt`, `python demo.py`, `python -m pytest -q`
+- [x] Push public GitHub repo, add topic `relate`
+- [x] Verify clone-from-scratch (2026-12-09: fresh clone, demo OK, 21 passed): fresh venv, `pip install -r requirements.txt`, `python demo.py`, `python -m pytest -q`
 - [x] Record video ≤2 min per script (`video/evidencegraph-gate-demo.mp4`, 108.4s, 1080p)
 - [x] Upload video (YouTube unlisted or Devpost upload) and fill the link above
 - [ ] Devpost: title, tagline, description above, Built With, repo link, video link
