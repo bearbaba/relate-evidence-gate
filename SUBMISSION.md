@@ -12,8 +12,8 @@ A payment gate for AI agents that decides ALLOW / REVIEW / BLOCK from a graph of
 
 ## Links
 
-- GitHub repo (public, topic `relate`): _to fill after push_
-- Demo video (≤2 min): _to fill after recording_
+- GitHub repo (public, topic `relate`): https://github.com/bearbaba/relate-evidence-gate
+- Demo video (≤2 min): recorded — `video/evidencegraph-gate-demo.mp4` (108.4s, 1920×1080, English narration + burned-in subtitles). YouTube link: _to fill after upload_
 - Live demo: run locally — `pip install -r requirements.txt && python demo.py` (no keys needed, works offline)
 
 ## Description (paste into Devpost)
@@ -63,9 +63,18 @@ The adjudication concept (distinct-evidence counting, budget + owner approval, A
 
 Relate by Neo4j (embedded Python client `relate-db`, Cypher, Relate CLI, HTTP Query API v2, Bolt, MCP), Python 3.12, pytest.
 
-## Demo video script (≤2:00)
+## Demo video (recorded 2026-12-09)
 
-Record a terminal screen-share at 1080p. Speak or caption each beat; keep total ≤1:55.
+File: `video/evidencegraph-gate-demo.mp4` — 108.4 seconds, 1920×1080 (1080p), 30 fps, H.264/AAC, 4.3 MB.
+English narration (natural voice, same as the channel's previous project videos) with burned-in English subtitles driven by word timings. Structure follows the channel standard: hook → design (graph schema diagram: Agent / PaymentRequest / Claim / Evidence / Decision / Owner) → live demo → evidence → closing.
+
+All on-screen terminal text is captured from real runs in this repo (no mock output): `python demo.py` (all six scenarios: ALLOW, contradiction REVIEW, duplicate-ID BLOCK, over-budget BLOCK, padding REVIEW, owner-approval REVIEW→ALLOW with decision history), `python -m pytest -q` (21 passed), and the real store summary (43 nodes, 71 relationships). Rebuild with `video/build/make_video.py` (captures in `video/build/demo-output.txt` / `pytest-output.txt`).
+
+Actual timeline: 0:00 title/hook · 0:10 graph design · 0:28 scenario 1 ALLOW · 0:42 scenario 2 contradiction REVIEW · 0:55 scenarios 3–5 BLOCK/BLOCK/padding · 1:13 scenario 6 owner approval → ALLOW · 1:24 verification (21/21 tests, audit graph, Cypher queries) · 1:38 closing.
+
+YouTube link: _to fill after upload (not yet uploaded)._
+
+### Original recording script (≤2:00, kept for reference)
 
 | Time | On screen | Narration |
 |---|---|---|
@@ -81,7 +90,8 @@ Record a terminal screen-share at 1080p. Speak or caption each beat; keep total 
 
 - [ ] Push public GitHub repo, add topic `relate`
 - [ ] Verify clone-from-scratch: fresh venv, `pip install -r requirements.txt`, `python demo.py`, `python -m pytest -q`
-- [ ] Record video ≤2 min per script, upload (YouTube unlisted or Devpost upload)
+- [x] Record video ≤2 min per script (`video/evidencegraph-gate-demo.mp4`, 108.4s, 1080p)
+- [ ] Upload video (YouTube unlisted or Devpost upload) and fill the link above
 - [ ] Devpost: title, tagline, description above, Built With, repo link, video link
 - [ ] Team/solo info, country Vietnam; confirm ≥18 eligibility
 - [ ] Submit before 09:00 2026-12-12 VN (target evening 2026-12-11); screenshot confirmation
