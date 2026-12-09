@@ -13,7 +13,7 @@ A payment gate for AI agents that decides ALLOW / REVIEW / BLOCK from a graph of
 ## Links
 
 - GitHub repo (public, topic `relate`): https://github.com/bearbaba/relate-evidence-gate
-- Demo video (≤2 min): recorded — `video/evidencegraph-gate-demo.mp4` (108.4s, 1920×1080, English narration + burned-in subtitles). YouTube link: _to fill after upload_
+- Demo video (≤2 min): recorded — `video/evidencegraph-gate-demo.mp4` (108.4s, 1920×1080, English narration + burned-in subtitles). YouTube: https://www.youtube.com/watch?v=-IHK1IWvn6U
 - Live demo: run locally — `pip install -r requirements.txt && python demo.py` (no keys needed, works offline)
 
 ## Description (paste into Devpost)
@@ -72,7 +72,7 @@ All on-screen terminal text is captured from real runs in this repo (no mock out
 
 Actual timeline: 0:00 title/hook · 0:10 graph design · 0:28 scenario 1 ALLOW · 0:42 scenario 2 contradiction REVIEW · 0:55 scenarios 3–5 BLOCK/BLOCK/padding · 1:13 scenario 6 owner approval → ALLOW · 1:24 verification (21/21 tests, audit graph, Cypher queries) · 1:38 closing.
 
-YouTube link: _to fill after upload (not yet uploaded)._
+YouTube: https://www.youtube.com/watch?v=-IHK1IWvn6U (public, uploaded 2026-12-09)
 
 ### Original recording script (≤2:00, kept for reference)
 
@@ -91,7 +91,7 @@ YouTube link: _to fill after upload (not yet uploaded)._
 - [ ] Push public GitHub repo, add topic `relate`
 - [ ] Verify clone-from-scratch: fresh venv, `pip install -r requirements.txt`, `python demo.py`, `python -m pytest -q`
 - [x] Record video ≤2 min per script (`video/evidencegraph-gate-demo.mp4`, 108.4s, 1080p)
-- [ ] Upload video (YouTube unlisted or Devpost upload) and fill the link above
+- [x] Upload video (YouTube unlisted or Devpost upload) and fill the link above
 - [ ] Devpost: title, tagline, description above, Built With, repo link, video link
 - [ ] Team/solo info, country Vietnam; confirm ≥18 eligibility
 - [ ] Submit before 09:00 2026-12-12 VN (target evening 2026-12-11); screenshot confirmation
